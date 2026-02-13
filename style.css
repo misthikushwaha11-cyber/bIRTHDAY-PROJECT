@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  background: black;
+  font-family: Georgia, serif;
+  color: pink;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 90%;
+  max-width: 400px;
+  border: 2px solid hotpink;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 0 20px hotpink;
+}
+
+.page {
+  display: none;
+  animation: fade 0.6s;
+}
+
+.page.active {
+  display: block;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  background: hotpink;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: deeppink;
+}
+
+.question {
+  font-size: 18px;
+  margin: 20px 0;
+}
+
+/* Slideshow container */
+.slideshow {
+  position: relative;
+  height: 220px;
+  background: black;
+}
+
+/* ✅ FIXED IMAGE STYLE – FACE WILL NOT CUT */
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 220px;
+  object-fit: contain;   /* 👈 MOST IMPORTANT */
+  background: black;
+  opacity: 0;
+  transition: opacity 1s;
+}
+
+.hearts {
+  font-size: 24px;
+  animation: float 2s infinite alternate;
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes float {
+  from { transform: translateY(0); }
+  to { transform: translateY(-10px); }
+}

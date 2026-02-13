@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mistu Birthday</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Page 1 -->
+  <div class="page active" id="page1">
+    <h1>Hello Mistu 🖤</h1>
+    <p class="question">Mistu ka favourite food kya hai?</p>
+    <div class="options">
+      <button onclick="rightAnswer()">Kurkure</button>
+      <button onclick="wrongAnswer()">Chocolate</button>
+    </div>
+  </div>
+
+  <!-- Page 2 -->
+  <div class="page" id="page2">
+    <h1>Tum mere liye 💖</h1>
+    <p>
+      Mistu sirf ek naam nhi hai ye ek emotion hai 
+      jab vi meri mistu mujhe suno na bolti hai
+      tab ek alag sa hi feeling aajata hai.
+      Tum sirf ek naam nahi ho.<br>
+      Tum ek strong dil ho jo sabke liye sochti hai.<br><br>
+      Shayad duniya ne kabhi tumhe ye feel nahi karaya,<br>
+      par tum important ho. Tum special ho.
+    </p>
+    <button onclick="nextPage()">Next</button>
+  </div>
+
+  <!-- Page 3 -->
+  <div class="page" id="page3">
+    <h1>🎂 Happy Birthday Mistu 🎉</h1>
+    <p>
+      Aaj ka din sirf tumhara hai.<br>
+      Tum deserve karti ho khushi, pyaar aur respect.
+    </p>
+
+    <audio controls>
+      <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <button onclick="nextPage()">Next</button>
+  </div>
+
+  <!-- Page 4 -->
+  <div class="page" id="page4">
+    <h1>💫 Memories 💫</h1>
+    <p> Happy Birthday meri pyari Mistu 
+      Mistu javi tumhe lage ki tum akeli
+      ho bass ek baar sunu na bola me 
+      me hamesa tumare sath rahunga Tumhra Doreman🤗
+    </p>
+    <div class="slideshow">
+      <img src="c:\Users\admin\OneDrive\Pictures\Camera Roll\Screenshot_20250715-134550~2.jpg" class="slide">
+      <img src="c:\Users\admin\OneDrive\Pictures\Camera Roll\photo.jpg" class="slide">
+      <img src="c:\Users\admin\OneDrive\Pictures\Camera Roll\IMG-20250528-WA0057.jpg" class="slide">
+      <img src="c:\Users\admin\OneDrive\Pictures\Camera Roll\IMG-20250228-WA0003.jpg" class="slide">
+      <img src="c:\Users\admin\OneDrive\Pictures\Camera Roll\IMG_20250823_071541.jpg" class="slide">
+    </div>
+    <button onclick="nextPage()">Next</button>
+  </div>
+
+  <!-- Page 5 -->
+  <div class="page" id="page5">
+    <h1>💖 Just for you 💖</h1>
+    <p>
+      Ye chhota sa gift meri taraf se, Mistu.<br>
+      Tum akeli nahi ho.<br>
+      Tum valuable ho.
+    </p>
+    <div class="hearts">💖 💖 💖 💖 💖</div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
